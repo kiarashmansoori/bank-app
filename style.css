@@ -295,3 +295,133 @@ h2 {
 .timer {
   font-weight: 600;
 }
+
+@media (max-width: 900px) {
+  body {
+    padding: 1.5rem;
+  }
+
+  nav {
+    padding: 0 1rem;
+  }
+
+  .login__input {
+    width: 10rem;
+  }
+
+  .app {
+    max-width: 100%;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto repeat(3, 14rem) auto;
+    gap: 1.5rem;
+  }
+
+  .movements__row {
+    padding: 1.75rem 2rem;
+  }
+
+  .operation {
+    padding: 2.5rem 2.5rem;
+  }
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  body {
+    padding: 1rem;
+    height: auto;
+    min-height: 100vh;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0 0.5rem;
+  }
+
+  .welcome {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .login {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .login__input {
+    width: 9rem;
+    margin-right: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .app {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto auto auto auto auto auto;
+    gap: 1.5rem;
+    margin: 2rem auto;
+  }
+
+  .balance {
+    grid-column: 1 / -1;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  .balance__value {
+    font-size: 3.4rem;
+  }
+
+  .movements {
+    grid-row: auto;
+    max-height: 30rem;
+  }
+
+  .movements__row {
+    padding: 1.5rem 1.5rem;
+    flex-wrap: wrap;
+  }
+
+  .movements__value {
+    margin-left: auto;
+  }
+
+  .summary {
+    grid-row: auto;
+    flex-wrap: wrap;
+    row-gap: 0.8rem;
+  }
+
+  .btn--sort {
+    margin-left: auto;
+  }
+
+  .operation {
+    padding: 2rem 2rem;
+  }
+
+  .form {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+    gap: 0.8rem;
+  }
+
+  .form.form--loan {
+    grid-template-columns: 1fr;
+  }
+
+  .form__label,
+  .form__label--loan {
+    grid-row: auto;
+    text-align: left;
+  }
+
+  .form__btn {
+    padding: 0.6rem;
+  }
+
+  .logout-timer {
+    text-align: center;
+  }
+}
